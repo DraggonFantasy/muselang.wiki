@@ -77,7 +77,13 @@ repeat 100 {
 ```
 
 ## Chords
-TODO
+**Syntax**: `(<Note1>[, <Note2>[, <Note3>, [...]]])`  
+**Meaning**:  
+Muselang also supports playing more than 1 note simultaneously. When notes are written between ( and ), they are played at the same time. Note, that simultaneous notes (also called **chords** in Muselang) can have different durations.  
+Chord can contain as many notes as you want (but at least 1).
+
+Example of chords:  
+`(C, D# eighth 50, E)` - C, D# and E are played simultaneosly.
 
 ## Phrases
 TODO
