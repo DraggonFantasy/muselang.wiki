@@ -86,13 +86,15 @@ Example of chords:
 `(C, D# eighth 50, E)` - C, D# and E are played simultaneosly.
 
 ## Phrases
-**Syntax**: ```muselang
+**Syntax**:
+```muselang
 phrase <PhraseName> {
 <Body>
 }
 ```
-**Meaning**:
-You can "group" notes in phrases and then play all this group by just writing name of the phrase. For example:
+**Meaning**:  
+You can "group" notes in phrases and then play all this group by just writing name of the phrase.  
+For example:  
 ```muselang
 phrase hello_world {
    C h 100
