@@ -86,4 +86,23 @@ Example of chords:
 `(C, D# eighth 50, E)` - C, D# and E are played simultaneosly.
 
 ## Phrases
-TODO
+**Syntax**: ```muselang
+phrase <PhraseName> {
+<Body>
+}
+```
+**Meaning**:
+You can "group" notes in phrases and then play all this group by just writing name of the phrase. For example:
+```muselang
+phrase hello_world {
+   C h 100
+   repeat 3 {
+      D
+      E
+   }
+}
+hello_world
+hello_world
+```
+will play `C h 100 D E D E D E C h 100 D E D E D E` (notes `C h 100 D E D E D E` are given name "hello_world", so when we write `hello_world` - that notes play)
+Phrase name must start with english letter (either capital or not) or `_` and contain any english letters, or digits or `_` sign.
