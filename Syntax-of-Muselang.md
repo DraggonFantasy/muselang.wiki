@@ -7,6 +7,16 @@ Every music unit has a syntax associated with it. For example, `C# quater 100` m
 
 Muselang interpreter reads script file from top to bottom, creating MIDI sequence containing all music units written in the script, and then plays that sequence or save it to a file (depending on the command given to the Muselang)
 
+## Comments
+Muselang has support of comments (comments are any text, that is ignored by interpreter and is intended for programer). Any text starting with `//` is treated as comment:
+```muselang
+// This is a comment
+C D E // This is a comment too
+phrase test { // Probably description of the phrase
+  // Another comment
+}
+```
+
 ## Music units and their syntax
 ### Notes
 _(**Note**: In code, "notes" are abstract pitches associated with name like "D#", while "notes with duration and velocity" are called "score note" meaning "note written in a score")_
